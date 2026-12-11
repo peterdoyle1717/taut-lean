@@ -1,39 +1,37 @@
 # Taut fillings in Lean
 
-A Lean 4 + Mathlib formalization of Peter Doyle, Matthew Ellison and Zili Wang, *Taut fillings*.
+A formalization of Doyle, Ellison and Wang, *Taut fillings*: tetrahedral (filling) volume adds
+under almost-disjoint union and taut fillings split, over `ℤ` and `ℚ`; and a taut filling of a
+simplicial 2-sphere is a clean, flag 3-complex with a clean shelling that may start at any tetrahedron.
 
-The development proves additivity of filling volume and splitting of taut fillings in dimensions
-n ≥ 2, over an infinite vertex type, together with the corresponding results for rational
-fillings. For a taut filling of a simplicial 2-sphere, it proves simpliciality, clean shellability
-starting at any tetrahedron, and the flag-complex property. The standard PL-topology implication
-from these shellings to a 3-ball (Danaraj and Klee, Proposition 1.2) is not formalized.
+## Main theorems
 
-The main endpoints depend only on Lean's standard axioms: `propext`, `Classical.choice` and `Quot.sound`.
+All in namespace `Taut`:
+
+- `Zvol_add_of_almost_disjoint_full`: `Zvol (X + Y) = Zvol X + Zvol Y` for `n`-cycles `X`, `Y` (`n ≥ 1`) sharing at most `n + 1` vertices (paper, Theorem 1).
+- `IsTaut.splits_full`: for `n ≥ 2`, every taut filling of such `X + Y` splits into taut fillings of `X` and `Y` (Theorem 1).
+- `Qvol_add_of_almost_disjoint_full`, `IsQTaut.splits_full`: the same over `ℚ` (Corollary 1).
+- `taut_filling_is_simplicialChain`: a taut filling of a 2-sphere has coefficients in `{-1, 0, 1}` (Theorem 2).
+- `taut_filling_is_clean3Complex`: its support is a clean 3-complex (Theorem 2).
+- `taut_filling_is_anyrootedStickerball`: its support has a clean shelling with boundary the sphere, starting at any tetrahedron (Theorem 3).
+- `taut_filling_is_flagComplex`: its support is a flag complex (Theorem 4).
+
+That such a shellable complex is a topological 3-ball is the standard PL fact (Danaraj and Klee), not formalized here.
+
+## Trust base
+
+Only `propext`, `Classical.choice` and `Quot.sound`; no `native_decide`.
 
 ## Build
 
-Requires Lean and Mathlib `v4.29.1`.
+Lean 4.29.1 with Mathlib v4.29.1:
 
-```sh
-cd lean
-lake exe cache get
-lake build
-```
+    cd lean
+    lake exe cache get
+    lake build
 
 ## Acknowledgments
 
 This work was supported by grants from Anthropic and OpenAI.
 
-## References
-
-- Peter Doyle, Matthew Ellison and Zili Wang. [*Taut fillings*](https://arxiv.org/abs/2505.09736).
-  arXiv:2505.09736, 2025; revised July 10, 2026.
-
-- Gopal Danaraj and Victor Klee. [*Shellings of spheres and polytopes*](https://doi.org/10.1215/S0012-7094-74-04150-7).
-  *Duke Mathematical Journal* **41** (1974), 443–451.
-
-- Leonardo de Moura and Sebastian Ullrich. [*The Lean 4 theorem prover and programming language*](https://doi.org/10.1007/978-3-030-79876-5_37).
-  CADE-28, 2021, 625–635.
-
-- The mathlib Community. [*The Lean mathematical library*](https://doi.org/10.1145/3372885.3373824).
-  Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs, 2020, 367–381.
+References are in [REFERENCES.md](REFERENCES.md).
