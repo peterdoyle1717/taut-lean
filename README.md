@@ -31,6 +31,6 @@ Lean 4.29.1 with Mathlib v4.29.1:
 
 ## Acknowledgments
 
-This work was supported by grants from Anthropic and OpenAI.
+The Lean formalization was supported by grants from Anthropic and OpenAI.
 
 References are in [REFERENCES.md](REFERENCES.md).
