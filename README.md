@@ -26,7 +26,6 @@ Only `propext`, `Classical.choice` and `Quot.sound`; no `native_decide`.
 
 Lean 4.29.1 with Mathlib v4.29.1:
 
-    cd lean
     lake exe cache get
     lake build
 
