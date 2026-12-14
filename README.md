@@ -31,6 +31,7 @@ Lean 4.29.1 with Mathlib v4.29.1:
 
 ## Acknowledgments
 
-The Lean formalization was supported by grants from Anthropic and OpenAI.
+The Lean formalization was supported by grants from Anthropic and OpenAI. Across this research program we worked
+with Claude, GPT, DeepSeek, and GLM.
 
 References are in [REFERENCES.md](REFERENCES.md).

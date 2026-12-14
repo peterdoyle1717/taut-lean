@@ -1,0 +1,46 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "title": "Taut fillings in Lean",
+  "creators": [
+    {
+      "name": "Doyle, Peter G.",
+      "orcid": "0000-0002-1279-6523"
+    }
+  ],
+  "description": "<p>A formalization in Lean 4 and Mathlib of the paper <i>Taut fillings</i> by Peter Doyle, Matthew Ellison and Zili Wang (arXiv:2505.09736): tetrahedral (filling) volume adds under almost-disjoint union and taut fillings split, over ℤ and ℚ; and a taut filling of a simplicial 2-sphere is a clean, flag 3-complex with a clean shelling that may start at any tetrahedron. The additivity in the paper's Theorem 1 is credited in the Lean to Matthew Ellison, the splitting to Doyle, Ellison and Wang. That such a shelling gives a 3-ball is the standard fact of Danaraj and Klee, not formalized here. The exact statements are in the Lean.</p><p>The Lean formalization was supported by grants from Anthropic and OpenAI. Across this research program we worked with Claude, GPT, DeepSeek, and GLM.</p>",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formalization",
+    "taut filling",
+    "filling volume",
+    "shelling",
+    "triangulated 2-sphere"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2505.09736",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "references": [
+    "Gopal Danaraj and Victor Klee. Shellings of spheres and polytopes. Duke Mathematical Journal 41 (1974), 443–451. DOI 10.1215/S0012-7094-74-04150-7.",
+    "Peter Doyle, Matthew Ellison and Zili Wang. Filling a triangulation of the 2-sphere. arXiv:2303.10773, 2023; v3, 2025.",
+    "Peter Doyle, Matthew Ellison and Zili Wang. Taut fillings. arXiv:2505.09736, 2025; v3, 2026.",
+    "Matthew Ellison. Lower bounds and integrality gaps in simplicial decomposition. arXiv:2404.01279, 2024.",
+    "Claire Mathieu and William Thurston. Rotation distance using flows. 1992; arXiv:2409.17905, 2024.",
+    "Lionel Pournin. The diameter of associahedra. Advances in Mathematics 259 (2014), 13–42. DOI 10.1016/j.aim.2014.02.035; arXiv:1207.6296.",
+    "Lionel Pournin and Zili Wang. Strong convexity in flip-graphs. arXiv:2106.08012, 2021; v3, 2026.",
+    "Daniel D. Sleator, Robert E. Tarjan and William P. Thurston. Rotation distance, triangulations, and hyperbolic geometry. Proceedings of the Eighteenth Annual ACM Symposium on Theory of Computing (STOC ’86), 1986, 122–135. DOI 10.1145/12130.12143.",
+    "Daniel D. Sleator, Robert E. Tarjan and William P. Thurston. Rotation distance, triangulations, and hyperbolic geometry. Journal of the American Mathematical Society 1 (1988), 647–681. DOI 10.1090/S0894-0347-1988-0928904-4.",
+    "William P. Thurston. Shapes of polyhedra and triangulations of the sphere. Geometry & Topology Monographs 1 (1998), 511–549. DOI 10.2140/gtm.1998.1.511; arXiv:math/9801088.",
+    "Zili Wang. Flip distance and triangulations of a polyhedron. Journal of Graph Theory 106 (2024), 676–685. DOI 10.1002/jgt.23096; arXiv:2205.11623.",
+    "Hassler Whitney. A theorem on graphs. Annals of Mathematics 32 (1931), 378–390. DOI 10.2307/1968197.",
+    "Leonardo de Moura and Sebastian Ullrich. The Lean 4 theorem prover and programming language. Automated Deduction – CADE 28, Springer, 2021, 625–635. DOI 10.1007/978-3-030-79876-5_37.",
+    "The mathlib Community. The Lean mathematical library. Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), 367–381. DOI 10.1145/3372885.3373824."
+  ]
+}
