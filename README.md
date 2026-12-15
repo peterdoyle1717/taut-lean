@@ -1,8 +1,10 @@
 # Taut fillings in Lean
 
-A formalization of Doyle, Ellison and Wang, *Taut fillings*: tetrahedral (filling) volume adds
-under almost-disjoint union and taut fillings split, over `ℤ` and `ℚ`; and a taut filling of a
-simplicial 2-sphere is a clean, flag 3-complex with a clean shelling that may start at any tetrahedron.
+A Lean formalization of Doyle, Ellison, and Wang, *Taut fillings*.
+
+Sleator, Tarjan, and Thurston asked how many tetrahedra are needed to fill a triangulated 2-sphere with a triangulated 3-ball. The paper shows that this minimum, `tetvol`, equals `Zvol`, the least ℓ₁ norm of an integral chain filling the sphere. Every minimizing filling gives a clean, shellable, flag triangulation of the ball.
+
+For `n ≥ 1`, integral filling volume `Zvol` and rational filling volume `Qvol` both add under almost-disjoint union, where the two `n`-cycles share at most `n + 1` vertices. For `n ≥ 2`, every minimizing integral or rational filling of their sum splits into minimizing fillings of the two cycles.
 
 ## Main theorems
 
@@ -31,7 +33,6 @@ Lean 4.29.1 with Mathlib v4.29.1:
 
 ## Acknowledgments
 
-The Lean formalization was supported by grants from Anthropic and OpenAI. Across this research program we worked
-with Claude, GPT, DeepSeek, and GLM.
+The Lean formalization used AI assistance and was supported by grants from Anthropic and OpenAI.
 
 References are in [REFERENCES.md](REFERENCES.md).

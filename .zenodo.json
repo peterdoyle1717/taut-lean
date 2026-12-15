@@ -10,7 +10,7 @@
       "orcid": "0000-0002-1279-6523"
     }
   ],
-  "description": "<p>A formalization in Lean 4 and Mathlib of the paper <i>Taut fillings</i> by Peter Doyle, Matthew Ellison and Zili Wang (arXiv:2505.09736): tetrahedral (filling) volume adds under almost-disjoint union and taut fillings split, over ℤ and ℚ; and a taut filling of a simplicial 2-sphere is a clean, flag 3-complex with a clean shelling that may start at any tetrahedron. The additivity in the paper's Theorem 1 is credited in the Lean to Matthew Ellison, the splitting to Doyle, Ellison and Wang. That such a shelling gives a 3-ball is the standard fact of Danaraj and Klee, not formalized here. The exact statements are in the Lean.</p><p>The Lean formalization was supported by grants from Anthropic and OpenAI. Across this research program we worked with Claude, GPT, DeepSeek, and GLM.</p>",
+  "description": "<p>A formalization in Lean 4 and Mathlib of the paper <i>Taut fillings</i> by Peter Doyle, Matthew Ellison and Zili Wang (arXiv:2505.09736): tetrahedral (filling) volume adds under almost-disjoint union and taut fillings split, over ℤ and ℚ; and a taut filling of a simplicial 2-sphere is a clean, flag 3-complex with a clean shelling that may start at any tetrahedron. The additivity in the paper's Theorem 1 is credited in the Lean to Matthew Ellison, the splitting to Doyle, Ellison and Wang. That such a shelling gives a 3-ball is the standard fact of Danaraj and Klee, not formalized here. The exact statements are in the Lean.</p><p>The Lean formalization used AI assistance and was supported by grants from Anthropic and OpenAI.</p>",
   "keywords": [
     "Lean 4",
     "Mathlib",
