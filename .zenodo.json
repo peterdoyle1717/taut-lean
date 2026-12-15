@@ -2,7 +2,7 @@
   "upload_type": "software",
   "access_right": "open",
   "license": "mit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Taut fillings in Lean",
   "creators": [
     {
