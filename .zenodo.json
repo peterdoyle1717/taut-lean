@@ -2,15 +2,15 @@
   "upload_type": "software",
   "access_right": "open",
   "license": "mit",
-  "version": "1.0.1",
-  "title": "Taut fillings in Lean",
+  "version": "1.0.2",
+  "title": "Taut fillings",
   "creators": [
     {
       "name": "Doyle, Peter G.",
       "orcid": "0000-0002-1279-6523"
     }
   ],
-  "description": "<p>A Lean formalization of Doyle, Ellison, and Wang, <em>Taut fillings</em>.</p>\n<p>Sleator, Tarjan, and Thurston asked how many tetrahedra are needed to fill a triangulated 2-sphere with a triangulated 3-ball. The paper shows that this minimum, tetvol, equals Zvol, the least ℓ₁ norm of an integral chain filling the sphere. Every minimizing filling gives a clean, shellable, flag triangulation of the ball, and the shelling can start at any tetrahedron. For the topological conclusion the paper uses a standard PL result of Danaraj and Klee.</p>\n<p>For n &ge; 1, integral filling volume Zvol and rational filling volume Qvol both add under almost-disjoint union, where the two n-cycles share at most n + 1 vertices. For n &ge; 2, every minimizing integral or rational filling of their sum splits into minimizing fillings of the two cycles. The Lean formalization credits the additivity theorem to Matthew Ellison and the splitting theorem to Doyle, Ellison, and Wang.</p>\n<p>The Lean formalization used AI assistance and was supported by grants from Anthropic and OpenAI.</p>",
+  "description": "<p>Sleator, Tarjan, and Thurston asked how many tetrahedra are needed to fill a triangulated 2-sphere with a triangulated 3-ball. Doyle, Ellison, and Wang show that this minimum, tetvol, equals Zvol, the least ℓ₁ norm of an integral chain filling the sphere. Every minimizing filling gives a clean, shellable, flag triangulation of the ball, and the shelling can start at any tetrahedron. For the topological conclusion the paper uses a standard PL result of Danaraj and Klee.</p>\n<p>For n &ge; 1, integral filling volume Zvol and rational filling volume Qvol both add under almost-disjoint union, where the two n-cycles share at most n + 1 vertices. For n &ge; 2, every minimizing integral or rational filling of their sum splits into minimizing fillings of the two cycles.</p>\n<p>The Lean formalization used AI assistance and was supported by grants from Anthropic and OpenAI.</p>",
   "keywords": [
     "Lean 4",
     "Mathlib",
